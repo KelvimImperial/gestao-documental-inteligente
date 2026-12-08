@@ -1,0 +1,10 @@
+Fatura nº FT 2025/6635
+Emitente: Kwanza Tech SA
+Cliente: João Pedro Neto
+NIF: 5648245888
+Descrição: serviços de consultoria
+Valor base: 417.000 Kz
+IVA (14%): 58.380 Kz
+Total a pagar: 475.380 Kz
+Pagamento por transferência bancária no prazo de 30 dias. IBAN AO06 0040 0000 158318191015.
+Documento processado por computador. Fatura sujeita a IVA. Recibo de quitação mediante pagamento.

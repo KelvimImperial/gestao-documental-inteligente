@@ -1,0 +1,10 @@
+Fatura nº FT 2025/5012
+Emitente: Kwanza Tech SA
+Cliente: Ana Baptista
+NIF: 5239670711
+Descrição: serviços de limpeza
+Valor base: 331.000 Kz
+IVA (14%): 46.340 Kz
+Total a pagar: 377.340 Kz
+Pagamento por transferência bancária no prazo de 15 dias. IBAN AO06 0040 0000 237566691015.
+Documento processado por computador. Fatura sujeita a IVA. Recibo de quitação mediante pagamento.
